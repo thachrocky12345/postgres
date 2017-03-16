@@ -1,3 +1,6 @@
+import utils.http_session
+import utils.transport
+import utils.session
 import smtplib
 import email.mime.multipart as Mulitpart
 import email.mime.text as MimeText
